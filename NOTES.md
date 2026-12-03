@@ -1,7 +1,6 @@
-Dashwise 1.2.2 ties the app into TorusApps.com.
+Dashwise 1.2.3.
 
-- The update check now reads the signed catalogue on TorusApps.com; when a newer version is out it shows Update available and opens the Dashwise page.
-- Check for updates, Website, More apps, Privacy policy and Email in Settings, About now point to torusapps.com, with a Developed by Jonathan Jackson line.
-- A 2.5-second animated opening screen after Android's own splash, which now shows the Dashwise icon on its dark background.
+- A new app icon: a night motorway inside a camera lens, also on the opening screen and Android's splash.
+- The opening screen's logo, name and tagline are now centred together.
 
 Installs over the earlier version and keeps everything.
