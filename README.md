@@ -50,6 +50,7 @@ Dashwise records the road in the background while you use Waze or Maps, saves th
 
 - **No account, no tracking:** No adverts, analytics or advertising ID. The developer receives nothing.
 - **Your videos stay yours:** Clips are stored in your phone's Movies/Dashwise folder. Backup to your own Google Drive is off until you turn it on.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Screen and look > Language.
 
 ## Download the Dashwise APK
 
