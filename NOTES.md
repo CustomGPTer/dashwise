@@ -1,7 +1,6 @@
-Dashwise 1.2.6
+## Dashwise 1.2.7
 
-New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Dashwise follows your phone's language, or pick one in Settings > Screen and look > Language.
+- Trip maps work again. The company supplying the map pictures had started printing "API KEY REQUIRED" across every one. They now come from OpenStreetMap, darkened to suit the app, with no key or sign-up needed.
+- The map credit in the corner is easy to read.
 
-Nothing else has changed. Install over your current Dashwise to keep everything.
+Installs over the earlier version and keeps everything.
